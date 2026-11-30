@@ -1,0 +1,40 @@
+{
+  "$schema": "https://yjmm10.github.io/project.schema.json",
+  "id": "academic-skill-nav",
+  "name": {
+    "en": "academic-skill-nav",
+    "zh": "academic-skill-nav"
+  },
+  "tagline": {
+    "en": "Academic skills directory: a catalog of AI-assisted research tools and skills",
+    "zh": "学术技能导航站：AI 辅助科研工具与技能目录"
+  },
+  "description": {
+    "en": "A catalog and directory of AI tools and skills for **research workflows**, spanning paper search, deep reading, writing and more; **purely static with zero build**, deployed on GitHub Pages.",
+    "zh": "面向**科研场景**的 AI 工具与技能目录导航，汇总论文检索、精读、写作等环节的辅助技能；**纯静态、零构建**，部署于 GitHub Pages。"
+  },
+  "status": "released",
+  "category": {
+    "en": "Website",
+    "zh": "网站"
+  },
+  "tags": [
+    {
+      "en": "Directory",
+      "zh": "导航站"
+    },
+    {
+      "en": "AI research",
+      "zh": "AI 科研"
+    },
+    {
+      "en": "Pure static",
+      "zh": "纯静态"
+    }
+  ],
+  "links": {
+    "site": "https://yjmm10.github.io/academic-skill-nav/",
+    "github": "https://github.com/yjmm10/academic-skill-nav"
+  },
+  "launched": "2026-11"
+}
